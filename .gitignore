@@ -1,0 +1,10 @@
+venv/
+data/
+*.pth
+*.json
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+*.ipynb
+.vscode/
